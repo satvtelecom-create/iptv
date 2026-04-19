@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV FHD" tvg-logo="https://static.imgb.in/logos/new/esportes/sportvfhd.png" group-title="ESPORTES", SPORTV FHD
+https://abdaon.com:443/o6jJyaq/pen6taR/5047
+#EXTINF:-1 tvg-id="sportv.br" tvg-name="SPORTV HD" tvg-logo="https://static.imgb.in/logos/new/esportes/sportvhd.png" group-title="ESPORTES", SPORTV HD
+https://abdaon.com:443/o6jJyaq/pen6taR/5012
+#EXTINF:-1 tvg-id="sportv-2.br" tvg-name="SPORTV 2 H265" tvg-logo="https://static.imgb.in/logos/new/esportes/sportv2h265.png" group-title="ESPORTES", SPORTV 2 H265
+https://abdaon.com:443/o6jJyaq/pen6taR/59820
+#EXTINF:-1 tvg-id="sportv-2.br" tvg-name="SPORTV 2 FHD" tvg-logo="https://static.imgb.in/logos/new/esportes/sportv2fhd.png" group-title="ESPORTES", SPORTV 2 FHD
+https://abdaon.com:443/o6jJyaq/pen6taR/5042
+#EXTINF:-1 tvg-id="sportv-2.br" tvg-name="SPORTV 2 HD" tvg-logo="https://static.imgb.in/logos/new/esportes/sportv2hd.png" group-title="ESPORTES", SPORTV 2 HD
+https://abdaon.com:443/o6jJyaq/pen6taR/5015
+#EXTINF:-1 tvg-id="sportv-3.br" tvg-name="SPORTV 3 H265" tvg-logo="https://static.imgb.in/logos/new/esportes/sportv3h265.png" group-title="ESPORTES", SPORTV 3 H265
+https://abdaon.com:443/o6jJyaq/pen6taR/59819
